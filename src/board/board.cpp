@@ -145,7 +145,7 @@ BoardSpecConfig get_board_config_compile_time() {
     fan_cfg.init.torch.counter_l_lim  = 0;
     fan_cfg.init.torch.unit           = PCNT_UNIT_0;
     fan_cfg.init.torch.channel        = PCNT_CHANNEL_0;
-    fan_cfg.init.self_test_rpm_thr   = 4000;
+    fan_cfg.init.self_test_rpm_thr   = 2000;
     fan_cfg.init.danger_rpm_thr      = 500;
     // Thermal model per board/fan -> PID gains are derived, not typed here.
     fan_cfg.thermal                  = fan_plant_fixed_blower();
